@@ -1,20 +1,27 @@
-# UTN programacion 1
+# UTN — Programming I (`TUPaD`)
 
-### Tecnicatura Universitaria en Programación
+    Python coursework and practical assignments completed during **Programming I**
+    (*Programación 1*) as part of the **Tecnicatura Universitaria en Programación (TUPaD)**
+    at **Universidad Tecnológica Nacional (UTN)**.
 
-📍 Universidad Tecnológica Nacional
+    ## Repository Structure
 
-## ✨ Estudiante
+    | Module | Topic | Folder |
+    | --- | --- | --- |
+    | 01 | Sequential Structures |
+    [`01-estructuras-secuenciales`](./01-estructuras-secuenciales) |
+    | 03 | Conditional Structures |
+    [`03-estructuras-condicionales`](./03-estructuras-condicionales) |
+    | 04 | Loops & Iteration | [`04-repetitivas`](./04-repetitivas) |
+    | 05 | Lists | [`05-listas`](./05-listas) |
+    | 06 | Functions | [`06-funciones`](./06-funciones) |
+    | 07 | Complex Data Structures | [`07-datos-complejos`](./07-datos-complejos) |
+    | 08 | File Handling | [`08-archivos`](./08-archivos) |
+    | 09 | Recursion | [`09-recursividad`](./09-recursividad) |
 
-Nombre: Saulo Garcia  
-Comisión: AGO2025-5  
+    ## Running the Exercises
 
-## 📂 Descripción del Repositorio
+    Requires **Python 3.10+**:
 
-Este repositorio almacena todas los trabajos prácticos realizados durante la cursada de Programación 1.
-
-## 📌 Estructura del repositorio
-
-Cada trabajo está organizado en carpetas individuales.  
-Los archivos de código fuente (.py) incluyen comentarios y estructura adecuada.  
-Se busca mantener un código limpio, ordenado y bien documentado.  
+    ```bash
+    python3 <folder>/<exercise>.py
